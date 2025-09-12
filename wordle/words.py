@@ -57,7 +57,9 @@ class WordRepository:
         w = word.lower()
         return w in self.get_allowed(length)
 
-    def choose_random_answer(self, length: int, rng: Optional[random.Random] = None) -> str:
+    def choose_random_answer(
+        self, length: int, rng: Optional[random.Random] = None
+    ) -> str:
         answers = self.get_answers(length)
         if not answers:
             raise ValueError("no answers for length")
@@ -72,7 +74,9 @@ class WordRepository:
         r.seed(seed)
         return answers[r.randrange(0, len(answers))]
 
-    def choose_daily_answer(self, length: int, epoch_date: date = date(2021, 6, 19)) -> str:
+    def choose_daily_answer(
+        self, length: int, epoch_date: date = date(2021, 6, 19)
+    ) -> str:
         answers = self.get_answers(length)
         if not answers:
             raise ValueError("no answers for length")
