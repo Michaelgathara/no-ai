@@ -7,11 +7,13 @@
 ## Table of contents
 
 - [Terminal Worlde](#terminal-wordle)
+
+
+## Terminal Worlde
+
 <div align="center">
   <img src="readme_images/terminal_wordle.png" alt="Terminal Wordle">
 </div>
-
-## Terminal Worlde
 
 - **Location**: `wordle/`
 - **Requires**: Python 3.10+
